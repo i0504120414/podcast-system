@@ -3,6 +3,14 @@
   "country": "US",
   "count": 25,
   "lookups": {
+    "121493675": {
+      "itunesId": "121493675",
+      "title": "NPR News Now",
+      "author": "NPR",
+      "feedUrl": "https://feeds.npr.org/500005/podcast.xml",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/a0/ab/27a0abb7-817f-d80c-4fed-6fd04d424333/mza_16804553558295235422.jpg/600x600bb.jpg",
+      "genre": "Daily News"
+    },
     "121493804": {
       "itunesId": "121493804",
       "title": "Wait Wait... Don't Tell Me!",
@@ -11,13 +19,13 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/94/fe/e994fed6-50a1-6519-9b84-b0beaa205242/mza_2290751556169099993.jpg/600x600bb.jpg",
       "genre": "Comedy"
     },
-    "214089682": {
-      "itunesId": "214089682",
-      "title": "Fresh Air",
-      "author": "NPR",
-      "feedUrl": "https://feeds.npr.org/381444908/podcast.xml",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/35/32/683532c0-dd91-676a-eeef-3ace951cd6e9/mza_6896198885971355473.jpg/600x600bb.jpg",
-      "genre": "Books"
+    "201671138": {
+      "itunesId": "201671138",
+      "title": "This American Life",
+      "author": "This American Life",
+      "feedUrl": "https://www.thisamericanlife.org/podcast/rss.xml",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fa/16/7d/fa167dfc-d04d-5676-fc83-ea4c2bc00e23/mza_16461113657293104053.png/600x600bb.jpg",
+      "genre": "Society & Culture"
     },
     "278981407": {
       "itunesId": "278981407",
@@ -75,6 +83,14 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/600x600bb.jpg",
       "genre": "Football"
     },
+    "1145089790": {
+      "itunesId": "1145089790",
+      "title": "Snapped: Women Who Murder",
+      "author": "Oxygen",
+      "feedUrl": "https://rss.art19.com/snapped-women-who-murder",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/600x600bb.jpg",
+      "genre": "True Crime"
+    },
     "1192761536": {
       "itunesId": "1192761536",
       "title": "Pod Save America",
@@ -115,14 +131,6 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/13/8f/f0138f4b-8bc3-0a64-2c11-ef566840f60f/mza_3062409012210474882.jpeg/600x600bb.jpg",
       "genre": "Comedy"
     },
-    "1368081567": {
-      "itunesId": "1368081567",
-      "title": "The Toast",
-      "author": "Dear Media",
-      "feedUrl": "https://feeds.megaphone.fm/DEARMEDIALLC7892434789",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/600x600bb.jpg",
-      "genre": "Comedy"
-    },
     "1379959217": {
       "itunesId": "1379959217",
       "title": "Morbid",
@@ -138,14 +146,6 @@
       "feedUrl": "https://podcastfeeds.nbcnews.com/HL4TzgYC",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/00/7a/8c007a42-e550-0214-d4cb-b59cd7edf194/mza_5305664083935674472.jpeg/600x600bb.jpg",
       "genre": "True Crime"
-    },
-    "1502871393": {
-      "itunesId": "1502871393",
-      "title": "All-In with Chamath, Jason, Sacks & Friedberg",
-      "author": "All-In Podcast, LLC",
-      "feedUrl": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/600x600bb.jpg",
-      "genre": "Technology"
     },
     "1510240831": {
       "itunesId": "1510240831",
@@ -163,14 +163,6 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/600x600bb.jpg",
       "genre": "Comedy"
     },
-    "1535809341": {
-      "itunesId": "1535809341",
-      "title": "The Joe Budden Podcast",
-      "author": "The Joe Budden Network",
-      "feedUrl": "https://rss.libsyn.com/shows/128607/destinations/2422538.xml",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/f2/21/fa/f221fabd-017f-5125-633b-f1fe4f39802a/mza_182995249085044287.jpg/600x600bb.jpg",
-      "genre": "Music"
-    },
     "1536352412": {
       "itunesId": "1536352412",
       "title": "Giggly Squad",
@@ -186,6 +178,14 @@
       "feedUrl": "https://feeds.megaphone.fm/GLT4787413333",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/600x600bb.jpg",
       "genre": "History"
+    },
+    "1539568321": {
+      "itunesId": "1539568321",
+      "title": "The Bible in a Year (with Fr. Mike Schmitz)",
+      "author": "Ascension",
+      "feedUrl": "https://feeds.fireside.fm/bibleinayear/rss",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/600x600bb.jpg",
+      "genre": "Christianity"
     },
     "1608813794": {
       "itunesId": "1608813794",
