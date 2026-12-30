@@ -3,6 +3,14 @@
   "country": "US",
   "count": 24,
   "lookups": {
+    "77001367": {
+      "itunesId": "77001367",
+      "title": "The Ramsey Show",
+      "author": "Ramsey Network",
+      "feedUrl": "https://feeds.megaphone.fm/RM4031649020",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/5a/58/525a5881-56d7-af3a-b134-5917b08d6d0f/mza_1355546972903263890.jpg/600x600bb.jpg",
+      "genre": "Investing"
+    },
     "201671138": {
       "itunesId": "201671138",
       "title": "This American Life",
@@ -66,14 +74,6 @@
       "feedUrl": "https://mcsorleys.barstoolsports.com/feed/pardon-my-take?",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/600x600bb.jpg",
       "genre": "Football"
-    },
-    "1145089790": {
-      "itunesId": "1145089790",
-      "title": "Snapped: Women Who Murder",
-      "author": "Oxygen",
-      "feedUrl": "https://rss.art19.com/snapped-women-who-murder",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/600x600bb.jpg",
-      "genre": "True Crime"
     },
     "1192761536": {
       "itunesId": "1192761536",
@@ -139,20 +139,20 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d0/b3/2d/d0b32d7f-ab2d-5791-83b0-854f698a9184/mza_13561258173056659752.jpg/600x600bb.jpg",
       "genre": "Philosophy"
     },
-    "1510240831": {
-      "itunesId": "1510240831",
-      "title": "The MeidasTouch Podcast",
-      "author": "MeidasTouch Network",
-      "feedUrl": "https://rss.amperwave.net/v2/feed/audacynetwork/16aa3c6bf526fae9db63070c73cad09f",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/73/32/80/733280d2-330a-2f24-c600-bc1088f9f899/mza_17833502176263457882.jpeg/600x600bb.jpg",
-      "genre": "News"
-    },
     "1521578868": {
       "itunesId": "1521578868",
       "title": "SmartLess",
       "author": "Jason Bateman, Sean Hayes, Will Arnett",
       "feedUrl": "https://feeds.simplecast.com/hNaFxXpO",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/600x600bb.jpg",
+      "genre": "Comedy"
+    },
+    "1536352412": {
+      "itunesId": "1536352412",
+      "title": "Giggly Squad",
+      "author": "Hannah Berner & Paige DeSorbo",
+      "feedUrl": "https://feeds.simplecast.com/6J0Ivoq9",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/09/a6/e809a65d-03c3-82ce-383b-5586f49acc5b/mza_10887220202918113929.jpg/600x600bb.jpg",
       "genre": "Comedy"
     },
     "1537788786": {
